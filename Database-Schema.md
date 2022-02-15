@@ -1,4 +1,5 @@
 <img width="820" alt="odds-ends-db" src="https://user-images.githubusercontent.com/88953247/153980959-9ce1d533-2926-4458-bb32-29037ec4232f.png">
+
 ### `Users`
 
 | column name   | data type | details                   |
