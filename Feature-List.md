@@ -7,7 +7,7 @@
 * Logged out user is redirected to the splash page
 
 ### 2. Create postings
-* User can create postings with captions
+* User can create postings with captions, location, available pick-up dates, and site-provided icon
 * User can edit postings
 * User can delete posts
 
