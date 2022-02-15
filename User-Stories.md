@@ -26,6 +26,6 @@ As a logged-in User, I want to be able to...
 
 ## Search
 As a logged-in User, I want to be able to...
-* C: ...create a search value for postings from a navigation bar search bar.
-* R: ...view searched-for postings that match my search value, and be able to navigate to them via the search bar.
-* D: ...delete my search value from a navigation bar search bar.
+* C: ...create a search query for postings from a navigation bar search bar.
+* R: ...view searched-for postings that match my search query, and be able to navigate to their unique pages via the search bar.
+* D: ...delete my search query from the search bar.
