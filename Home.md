@@ -16,7 +16,6 @@ Schema of the PostgreSQL database
 Rough-draft planning of site layout
 
 ## Routes
-
 ### [API Documentation](https://github.com/strewm/odds-and-ends/wiki/API-Documentation)
 API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend
 
