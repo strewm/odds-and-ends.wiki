@@ -1,6 +1,6 @@
 This web application uses the following API routes to both dynamically update and redirect the page for users.
 
-## Session
+### Session
 * A user can sign up, log in, and log out.
   * `GET session/signup`
   * `POST session/signup`
