@@ -11,8 +11,8 @@ List of user stories for each feature
 ## [Database Schema](https://github.com/strewm/odds-and-ends/wiki/Database-Schema)
 Schema of the PostgreSQL database
 
-## [API Documentation]()
+## [API Documentation](https://github.com/strewm/odds-and-ends/wiki/API-Documentation)
 API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend
 
-## [Frontend Routes]()
+## [Frontend Routes](https://github.com/strewm/odds-and-ends/wiki/Frontend-Routes)
 Routes that return a HTML page that users can interact with
