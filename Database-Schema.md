@@ -47,18 +47,17 @@
 * `posting_id` references `Postings` table
 
 
-### `Saved`
+### `Saved` (join)
 
-| column name   | data type | details                   |
-| ---           | ---       | ---                       |
-| id            | int       | not null, pk, increment   |
-| userId   | int       | not null, foreign key     |
-| postId    | int       | not null, foreign key     |
-| createdAt    | timestamp | not null                  |
-| updatedAt    | timestamp | not null                  |
+| Column Name   | Data Type     | Details                |
+| ------------- | ------------- | -------------          |
+| id            | integer       | not null, primary key  | 
+| user_id       | integer       | not null, foreign key  |
+| posting_id    | integer       | not null, foreign key  |
+| created-at	| datetime	| not null               |
+| updated-at	| datetime	| not null               |
 
-* `postId` references `Posts` table
-
-* `userId` references `Users` table
+* `user_id` references `Users` table
+* `posting_id` references `Postings` table
 
 
