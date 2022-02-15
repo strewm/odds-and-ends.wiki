@@ -2,50 +2,52 @@
 
 ### `Users`
 
-| column name   | data type | details                   |
-| ---           | ---       | ---                       |
-| id            | int       | not null, pk, increment   |
-| username      | varchar   | not null, unique          |
-| firstName      | varchar   | not null          |
-| lastName      | varchar   | not null          |
-| email      | varchar   | not null, unique          |
-| biography      | varchar   |          |
-| hashedPassword      | varchar   | not null                  |
-| createdAt    | timestamp | not null                  |
-| updatedAt    | timestamp | not null                  |
+| column name     | data type   | details                        |
+| ---             | ---         | ---                            |
+| id              | int         | not null, primary key          |
+| username        | string(50)  | not null, unique               |
+| email           | string(100) | not null, unique               |
+| profile_picture | text        | not null, default="defaultpic" |
+| hashed_password | string      | not null                       |
+| createdAt       | datetime    | not null                       |
+| updatedAt       | datetime    | not null                       |
 
 
-### `Posts`
+### `Postings`
 
-| column name   | data type | details                   |
-| ---           | ---       | ---                       |
-| id            | int       | not null, pk, increment   |
-| userId       | int       | not null, foreign key     |
-| image      | text   |  not null                    |
-| caption       | text   |                  |
-| createdAt    | timestamp | not null                  |
-| updatedAt    | timestamp | not null                  |
+| Column Name   | Data Type     | Details                |
+| ------------- | ------------- | -------------          |
+| id            | integer       | not null, primary key  | 
+| user_id       | integer       | not null, foreign key  |
+| address       | string(100)   | not null               |
+| city          | string(200)   | not null               |
+| state         | string(2)     | not null               |
+| zipcode       | string(20)    | not null               |
+| name          | string        | not null               |
+| caption       | text          | not null               |
+| icon          | text          | not null               |
+| created-at	| datetime	| not null               |
+| updated-at	| datetime	| not null               |
 
-* `userId` references `Users` table
-
-### `Comments`
-
-| column name   | data type | details                   |
-| ---           | ---       | ---                       |
-| id            | int       | not null, pk, increment   |
-| userId    | int       | not null, foreign key               |
-| postId      | int       | not null, foreign key               |
-| comment    | text | not null                  |
-| edited    | boolean | not null                  |
-| createdAt    | timestamp | not null                  |
-| updatedAt    | timestamp | not null                  |
+* `user_id` references `Users` table
 
 
-* `userId` references `Users` table
+### `Pickups`
 
-* `postId` references `Posts` table
+| Column Name   | Data Type     | Details                |
+| ------------- | ------------- | -------------          |
+| id            | integer       | not null, primary key  | 
+| user_id       | integer       | not null, foreign key  |
+| posting_id    | integer       | not null, foreign key  |
+| date   	| datetime	| not null               |
+| created-at	| datetime	| not null               |
+| updated-at	| datetime	| not null               |
 
-### `Likes`
+* `user_id` references `Users` table
+* `posting_id` references `Postings` table
+
+
+### `Saved`
 
 | column name   | data type | details                   |
 | ---           | ---       | ---                       |
@@ -59,32 +61,4 @@
 
 * `userId` references `Users` table
 
-### `Follows`
 
-| column name   | data type | details                   |
-| ---           | ---       | ---                       |
-| id            | int       | not null, pk, increment   |
-| followeeId    | int       | not null, foreign key     |
-| followerId   | int       | not null, foreign key     |
-| createdAt    | timestamp | not null                  |
-| updatedAt    | timestamp | not null                  |
-
-* `followeeId` references `Users` table
-
-* `followerId` references `Users` table
-
-## Bonus
-### `Messages`
-
-| column name   | data type | details                   |
-| ---           | ---       | ---                       |
-| id            | int       | not null, pk, increment   |
-| senderId    | int       | not null, foreign key     |
-| recipientId   | int       | not null, foreign key     |
-| content   | text       | not null     |
-| createdAt    | timestamp | not null                  |
-| updatedAt    | timestamp | not null                  |
-
-* `senderId` references `Users` table
-
-* `recipientId` references `Users` table
