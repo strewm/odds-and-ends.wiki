@@ -17,12 +17,12 @@
 * User can delete pickup date
 * Users can view pickups from other users on all posts
 
+
+
+## BONUS
 ### 4. Create saved postings
 * User can create saved posting
 * User can delete saved posting
 
-
-
-## BONUS
 ### 5. Search Bar
 * Allow users to search for users and posts
