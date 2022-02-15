@@ -1,5 +1,4 @@
-# API-Routes
-This web app uses the following API routes to both dynamically update and redirect the page to create a single-page-app-like feel for the user for specific features.
+This web application uses the following API routes to both dynamically update and redirect the page for users.
 
 ## Session
 * A user can sign up, log in, and log out.
