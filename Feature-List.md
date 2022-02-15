@@ -19,7 +19,7 @@
 
 
 
-## BONUS
+## Bonus
 ### 4. Create saved postings
 * User can create saved posting
 * User can delete saved posting
