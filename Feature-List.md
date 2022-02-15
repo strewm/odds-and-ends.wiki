@@ -1,30 +1,24 @@
 ## MVP List
-### 1. New Account creation, log in, log out
+### 1. New account creation, log in, log out
 * Users can create an account
 * Users can log in and log out
-* Make certain features only usable to logged in users
-* Logged in users are redirected to their home photo feed
-* Logged out users are redirected to home page
+* Signed out users can only view the splash, login, and signup pages
+* Logged in users are redirected to the home page
+* Logged out users are redirected to the splash page
 
-### 2. Create Posts
+### 2. Create postings
 * User can create posts with captions
 * User can edit captions
 * Displays how many likes are on a post
 * User can delete posts and captions
 
-### 3. Create Likes
+### 3. Schedule pickups on postings
 * User can create, and delete likes
 * Users can view how many likes a post has
 
-### 4. Create Comments
+### 4. Create saved postings
 * User can create, edit, and delete comments on specific posts
 * Users can see comments from other users on all posts
-
-## 5. Create Follows/Photo-Feed
-* User can follow, and unfollow other users
-* Photo feed will display posts from followed users
-* Photo feed will display all posts if user does not follow anyone
-* Users can view other user's followers and following
 
 
 
