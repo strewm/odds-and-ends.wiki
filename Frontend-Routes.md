@@ -2,7 +2,7 @@
 If a user visits the site and is not logged in, they will be presented with a page that shows a login form and a link to a sign up page.
   * `GET /`
 
-If a user visits the site and is logged in, they will be redirected to the photo feed homepage. 
+If a user visits the site and is logged in, they will be redirected to the postings homepage. 
   * `GET /`
 
 
