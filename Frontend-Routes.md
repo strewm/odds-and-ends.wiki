@@ -11,17 +11,17 @@ Users will be presented a sign up form.
   * `GET /signup`
 
 
-## Profile Page
-If a user is logged in they will be redirected to the profile page of the user that they click on.
-  * `GET /:username`
-
-
 ## Posts
 If a user clicks on a posting they will be redirected to the posting's page. The user will be able to view the scheduled pickups left by other users.
   * `GET /:username/posting/:postId`
 
 If a user is logged in they will be able to create new postings.
   * `GET /create`
+
+
+## Profile Page
+If a user is logged in they will be redirected to the profile page of the user that they click on.
+  * `GET /:username`
 
 
 ## Saved 
