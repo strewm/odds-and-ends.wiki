@@ -13,7 +13,7 @@ This web application uses the following API routes to both dynamically update an
   * `GET /users/:username` (profile)
   * `GET /postings/all` (home)
 
-## Posts
+## Postings
 * A logged in user can view, create, edit, and delete a posting that belongs to or was created by them.
   * `GET /postings/:userId/postings`
   * `POST /postings/create`
