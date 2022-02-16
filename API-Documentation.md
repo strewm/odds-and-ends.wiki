@@ -10,8 +10,8 @@ This web application uses the following API routes to both dynamically update an
 
 ## Users
 * A logged in user can view their profile page (displays their postings and saved postings) and home feed (displays all postings).
-  * `GET /users/:username`
-  * `GET /postings/all`
+  * `GET /users/:username` (profile)
+  * `GET /postings/all` (home)
 
 ## Posts
 * A logged in user can view, create, edit, and delete a posting that belongs to or was created by them.
