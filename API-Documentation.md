@@ -1,6 +1,6 @@
 This web application uses the following API routes to both dynamically update and redirect the page for users.
 
-### Session
+## Session
 * A user can sign up, log in, and log out.
   * `GET session/signup`
   * `POST session/signup`
@@ -9,35 +9,25 @@ This web application uses the following API routes to both dynamically update an
   * `POST session/logout`
 
 ## Users
-* A logged in user can view their profile page, which displays their user bio and all of the user's posts. The user bio displays username, name, bio, total post count, follower count, and following count without causing a refresh/redirect.
-  * `GET /users/:username` (profile)
-  * `GET /users/:username/followers` (user followers)
-  * `DELETE /users/:username/followers`
-  * `GET /users/:username/following` (user following)
-  * `DELETE /users/:username/following`
+* A logged in user can view their profile page, which displays their postings and saved postings.
+  * `GET /users/:username`
 
 ## Posts
-* A logged in user can view, add, edit, and delete a post that belongs to or were created by them.
-  * `GET /posts/:userId/posts`(Photo Feed)
-  * `POST /posts/create` (Create post modal)
-  * `PUT /posts/:postId`
-  * `DELETE /posts/:postId`
+* A logged in user can view, create, edit, and delete a posting that belongs to or was created by them.
+  * `GET /postings/:userId/postings`
+  * `POST /postings/create`
+  * `PUT /postings/:postingId`
+  * `DELETE /postings/:postingId`
 
-## Comments
-* A logged in user may view, add, edit, and delete a comment without causing a refresh/redirect.
-  * `GET /comments/:postId`
-  * `POST /comments/:postId`
-  * `PUT /comments/:commentId`
-  * `DELETE /comments/:commentId`
+## Pickups
+* A logged in user may view, add, edit, and delete a pickup on a posting without causing a refresh/redirect.
+  * `GET /pickups/:postId/pickups`
+  * `POST /pickups/:postId/pickups`
+  * `PUT /pickups/:pickupId`
+  * `DELETE /pickups/:pickupId`
 
-## Likes
-* A logged in user may view and delete a like on posts that belong to them or were created by them without causing a refresh/redirect.
-  * `GET /posts/:postId/likes`
-  * `POST /posts/:postId/likes`
-  * `DELETE /posts/:postId/likes/:likeId`
-
-## Follows
-* A logged in user may view, add, and delete user following without causing a refresh/redirect.
-  * `GET /following/:username` 
-  * `POST /following/:username/:targetid`
-  * `DELETE /following/:username/:targetid`
+## Saved
+* A logged in user may view and delete saved postings that belong to them without causing a refresh/redirect.
+  * `GET /postings/:postingId/saved`
+  * `POST /postings/:postingId/saved`
+  * `DELETE /postings/:postingId/saved/:savedId`
